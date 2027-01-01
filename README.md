@@ -7,6 +7,7 @@
 [![Claude Code Skill](https://img.shields.io/badge/Claude_Code-Skill-d97757)](https://code.claude.com/docs/en/skills)
 [![OWASP Top 10:2025](https://img.shields.io/badge/OWASP_Top_10-2025-3b6cff)](https://top10.owasp.org/2025/)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/ksthink/OWASP_scan?style=flat&color=dfb317)](https://github.com/ksthink/OWASP_scan)
 [![Last commit](https://img.shields.io/github/last-commit/ksthink/OWASP_scan)](https://github.com/ksthink/OWASP_scan/commits/main)
 
@@ -18,7 +19,7 @@
 
 *의심만 늘어놓지 않습니다. 공격 경로를 코드에서 확인하고 보고합니다.*
 
-[설치](#설치) • [사용](#사용) • [알아둘 점](#알아둘-점) • [출처](#출처)
+[설치](#설치) • [사용](#사용) • [알아둘 점](#알아둘-점) • [출처](#출처) • [라이선스](#라이선스)
 
 ---
 
@@ -57,3 +58,7 @@ gitleaks, semgrep, osv-scanner, trivy, npm, pip-audit이 설치되어 있으면 
 점검 항목은 OWASP Top 10 Team의 [OWASP Top 10:2025](https://top10.owasp.org/2025/)
 ([CC BY 3.0](http://creativecommons.org/licenses/by/3.0/deed.en_US))를 한국어로 요약하고 코드 점검용으로 바꾼 것입니다.
 OWASP의 공식 프로젝트가 아닙니다.
+
+## 라이선스
+
+[MIT](LICENSE). 단, OWASP 문서를 바탕으로 한 점검 항목(`references/owasp-2025.md`)을 재사용할 때는 위 출처와 CC BY 3.0 표시를 유지해야 합니다.

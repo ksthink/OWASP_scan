@@ -7,6 +7,7 @@
 [![Claude Code Skill](https://img.shields.io/badge/Claude_Code-Skill-d97757)](https://code.claude.com/docs/en/skills)
 [![OWASP Top 10:2025](https://img.shields.io/badge/OWASP_Top_10-2025-3b6cff)](https://top10.owasp.org/2025/)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/ksthink/OWASP_scan?style=flat&color=dfb317)](https://github.com/ksthink/OWASP_scan)
 [![Last commit](https://img.shields.io/github/last-commit/ksthink/OWASP_scan)](https://github.com/ksthink/OWASP_scan/commits/main)
 
@@ -18,7 +19,7 @@
 
 *Not just a list of suspicions. It confirms the attack path in your code before reporting.*
 
-[Install](#install) • [Usage](#usage) • [Good to know](#good-to-know) • [Source](#source)
+[Install](#install) • [Usage](#usage) • [Good to know](#good-to-know) • [Source](#source) • [License](#license)
 
 ---
 
@@ -58,3 +59,7 @@ If gitleaks, semgrep, osv-scanner, trivy, npm, or pip-audit is installed, the sk
 The checks are a Korean summary of the [OWASP Top 10:2025](https://top10.owasp.org/2025/) by the OWASP Top 10 Team
 ([CC BY 3.0](http://creativecommons.org/licenses/by/3.0/deed.en_US)), adapted for code review.
 This is not an official OWASP project.
+
+## License
+
+[MIT](LICENSE). If you reuse the checks based on the OWASP document (`references/owasp-2025.md`), keep the attribution above and the CC BY 3.0 notice.

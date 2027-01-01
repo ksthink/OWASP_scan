@@ -7,6 +7,7 @@
 [![Claude Code Skill](https://img.shields.io/badge/Claude_Code-Skill-d97757)](https://code.claude.com/docs/en/skills)
 [![OWASP Top 10:2025](https://img.shields.io/badge/OWASP_Top_10-2025-3b6cff)](https://top10.owasp.org/2025/)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/ksthink/OWASP_scan?style=flat&color=dfb317)](https://github.com/ksthink/OWASP_scan)
 [![Last commit](https://img.shields.io/github/last-commit/ksthink/OWASP_scan)](https://github.com/ksthink/OWASP_scan/commits/main)
 
@@ -18,7 +19,7 @@
 
 *不只是罗列疑点，而是先在代码中确认攻击路径，再进行报告。*
 
-[安装](#安装) • [使用](#使用) • [注意事项](#注意事项) • [来源](#来源)
+[安装](#安装) • [使用](#使用) • [注意事项](#注意事项) • [来源](#来源) • [许可证](#许可证)
 
 ---
 
@@ -58,3 +59,7 @@ cp -R OWASP_scan/.claude/skills/owasp-scan ~/.claude/skills/
 检查项目以 OWASP Top 10 Team 的 [OWASP Top 10:2025](https://top10.owasp.org/2025/)
 （[CC BY 3.0](http://creativecommons.org/licenses/by/3.0/deed.en_US)）为基础，用韩语概括并改编为代码检查用途。
 本项目不是 OWASP 官方项目。
+
+## 许可证
+
+[MIT](LICENSE)。如果再利用基于 OWASP 文档的检查项目（`references/owasp-2025.md`），须保留上述来源和 CC BY 3.0 声明。
