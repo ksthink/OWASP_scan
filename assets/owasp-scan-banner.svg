@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="owasp-scan — Scan your code against the OWASP Top 10:2025">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050b24"/>
+      <stop offset="0.55" stop-color="#0a1336"/>
+      <stop offset="1" stop-color="#05081c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6d7cff"/>
+      <stop offset="1" stop-color="#3fd6c4"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b6cff"/>
+      <stop offset="1" stop-color="#8b3dff"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#7d90d8" stroke-opacity="0.07"/>
+    </pattern>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#5f74c9" fill-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+  <rect x="36" y="36" width="150" height="90" fill="url(#dots)"/>
+  <rect x="36" y="500" width="150" height="90" fill="url(#dots)"/>
+  <ellipse cx="940" cy="330" rx="360" ry="250" fill="#2b4bd8" fill-opacity="0.13"/>
+
+  <!-- title -->
+  <text x="88" y="302" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="86" font-weight="700" fill="#f5f7ff">owasp<tspan fill="#6d7cff">-</tspan>scan</text>
+  <text x="92" y="358" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#aebadd">Scan your code against the OWASP Top 10:2025</text>
+  <rect x="94" y="392" width="122" height="6" rx="3" fill="url(#accent)"/>
+  <circle cx="236" cy="395" r="5" fill="#e8d5ae"/>
+
+  <!-- back window: code with a flagged line -->
+  <g transform="rotate(3 990 270)">
+    <rect x="800" y="118" width="386" height="304" rx="18" fill="#0d1738" stroke="#2a3a6e" stroke-width="2"/>
+    <circle cx="832" cy="146" r="7" fill="#ff5f57"/>
+    <circle cx="856" cy="146" r="7" fill="#febc2e"/>
+    <circle cx="880" cy="146" r="7" fill="#28c840"/>
+    <rect x="828" y="184" width="150" height="12" rx="6" fill="#46538a"/>
+    <rect x="990" y="184" width="90" height="12" rx="6" fill="#39477a"/>
+    <rect x="852" y="216" width="220" height="12" rx="6" fill="#39477a"/>
+    <rect x="814" y="240" width="358" height="30" rx="8" fill="#451d26"/>
+    <rect x="852" y="249" width="270" height="12" rx="6" fill="#e5484d"/>
+    <rect x="852" y="284" width="190" height="12" rx="6" fill="#46538a"/>
+    <rect x="1080" y="316" width="80" height="12" rx="6" fill="#46538a"/>
+    <rect x="1080" y="348" width="70" height="12" rx="6" fill="#46538a"/>
+  </g>
+
+  <!-- front window: results by category -->
+  <g transform="rotate(-2 860 390)">
+    <rect x="656" y="232" width="408" height="316" rx="18" fill="#0b1531" stroke="#33477f" stroke-width="2"/>
+    <circle cx="688" cy="260" r="7" fill="#ff5f57"/>
+    <circle cx="712" cy="260" r="7" fill="#febc2e"/>
+    <circle cx="736" cy="260" r="7" fill="#28c840"/>
+    <rect x="684" y="292" width="56" height="26" rx="6" fill="#451d26"/>
+    <text x="712" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#ff6b7a" text-anchor="middle">A01</text>
+    <rect x="756" y="299" width="210" height="12" rx="6" fill="#46538a"/>
+    <circle cx="1024" cy="305" r="8" fill="#e5484d"/>
+    <rect x="684" y="338" width="56" height="26" rx="6" fill="#123d2a"/>
+    <text x="712" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#3fd68f" text-anchor="middle">A02</text>
+    <rect x="756" y="345" width="150" height="12" rx="6" fill="#46538a"/>
+    <circle cx="1024" cy="351" r="8" fill="#2fbf71"/>
+    <rect x="684" y="384" width="56" height="26" rx="6" fill="#43351a"/>
+    <text x="712" y="402" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#f5c451" text-anchor="middle">A03</text>
+    <rect x="756" y="391" width="180" height="12" rx="6" fill="#46538a"/>
+    <circle cx="1024" cy="397" r="8" fill="#d9a53a"/>
+    <rect x="684" y="430" width="56" height="26" rx="6" fill="#123d2a"/>
+    <text x="712" y="448" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#3fd68f" text-anchor="middle">A04</text>
+    <rect x="756" y="437" width="130" height="12" rx="6" fill="#46538a"/>
+    <circle cx="1024" cy="443" r="8" fill="#2fbf71"/>
+    <rect x="684" y="476" width="56" height="26" rx="6" fill="#451d26"/>
+    <text x="712" y="494" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#ff6b7a" text-anchor="middle">A05</text>
+    <rect x="756" y="483" width="220" height="12" rx="6" fill="#46538a"/>
+    <circle cx="1024" cy="489" r="8" fill="#e5484d"/>
+  </g>
+
+  <!-- shield badge -->
+  <circle cx="664" cy="162" r="47" fill="url(#badge)" stroke="#9db4ff" stroke-width="2"/>
+  <path d="M664 131 L690 141 V162 C690 178 679 189 664 195 C649 189 638 178 638 162 V141 Z" fill="#ffffff"/>
+  <path d="M652 163 L661 172 L677 153" fill="none" stroke="#4a55ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- magnifier -->
+  <path d="M1171 501 L1206 536" stroke="#e2c892" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="1134" cy="464" r="50" fill="#14204d" stroke="#ecd9b0" stroke-width="12"/>
+  <path d="M1134 438 V470" stroke="#ff6b7a" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="1134" cy="488" r="5.5" fill="#ff6b7a"/>
+
+  <path d="M716 150 C 800 96, 900 92, 972 128" fill="none" stroke="#6d7cff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M972 128 l-16 -2 l8 14 z" fill="#6d7cff"/>
+  <text x="1222" y="196" font-family="monospace" font-size="22" fill="#6d7cff">+</text>
+  <text x="612" y="470" font-family="monospace" font-size="20" fill="#3fd6c4">+</text>
+  <circle cx="1226" cy="250" r="9" fill="none" stroke="#6d7cff" stroke-width="2"/>
+  <circle cx="792" cy="592" r="7" fill="none" stroke="#3fd6c4" stroke-width="2"/>
+</svg>
